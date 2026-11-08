@@ -11,7 +11,8 @@ LED_FILES = [
   [:TM163x,       "tm163x"],
   [:TM1637,       "tm1637"],
   [:TM1638,       "tm1638"],
-  [:TM1652,       "tm1652"]
+  [:TM1652,       "tm1652"],
+  [:FourteenSegment, "fourteen_segment"]
 ]
 
 module Denko

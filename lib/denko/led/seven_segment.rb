@@ -123,7 +123,7 @@ module Denko
 
       def write(string, soft: false)
         str     = string.to_s.upcase
-        char    =  str[0]
+        char    = str[0]
         bits    = CHARACTERS[char] || ALL_OFF
         bits    = bits.map { |b| 1^b } if inverted
 

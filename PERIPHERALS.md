@@ -20,7 +20,8 @@
 | :---------------   | :------:           | :--------         | :---------------      |------ |
 | LED                | :green_heart:      | Digi/Ana Out      | `LED::Base`           |
 | RGB LED            | :green_heart:      | Digi/Ana Out      | `LED::RGB`            |
-| Seven Segment      | :green_heart:      | Digital Out       | `LED::SevenSegment`   | Bit 7 can be decimal point **OR** colon
+| Seven Segment      | :green_heart:      | Digital Out       | `LED::SevenSegment`   | Additional decimal point **OR** colon
+| Fourteen Segment   | :green_heart:      | Digital Out       | `LED::FourteenSegment`| Additional decimal point **OR** colon
 | Seven Segment SPI  | :green_heart:      | SPI               | `LED::SevenSegmentSPI`| Multiple SevenSegment thru 595 registers
 | MAX7219            | :heart:            | SPI               | `LED::MAX7219`        | 8x 7-Segment w/DP
 | TM1637             | :green_heart:      | Digi Out Bit-Bang | `LED::TM1637`         | 4x 7-Seg+Colon **OR** 6x 7-Seg+DPs
